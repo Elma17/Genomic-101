@@ -1,0 +1,9 @@
+>valid_sequence | A clean, well-formed DNA sequence
+ATGCGATCGATCGATCGATCG
+ATCGATCGATCGTAA
+
+>high_gc | Unusually high GC content — will trigger a warning later
+GCGCGCGCGCGCGCGCGCGCGCGCGCGCGCGCGCGCGCGCGCGCGCGCGCGCTAA
+
+>with_errors | Contains invalid characters — our spell checker should catch these
+ATGCGXTCGATYCGATCGZTAA
